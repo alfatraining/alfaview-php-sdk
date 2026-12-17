@@ -5,6 +5,7 @@ A PHP library for the [alfaview API v2](https://apis.alfaview.com/v2/docs/openap
 ### Getting started
 - Signup for an alfaview account on [alfaview.com](https://alfaview.com)
 - Create your API credentials in the alfaview administration, see the [support center](https://support.alfaview.com/en/developers/request-your-api-credentials/)
+- Requires PHP 8.1 or newer
 - Include this SDK via Composer (`composer require alfatraining/alfaview-php-sdk`) and take it for a spin
 
 ### Convenient usage
